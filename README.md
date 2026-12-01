@@ -1,2 +1,2 @@
 # cp2-git-practice
-GitとGitHaubの基礎操作を復習
+目標：お金貯める
